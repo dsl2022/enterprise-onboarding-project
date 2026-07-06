@@ -23,12 +23,14 @@ terraform.rc
 *.key
 *.p12
 *.pfx
-.env
-.env.*
 
 # OS / IDE
 .DS_Store
 .idea/
 *.iml
-.vscode/
 .claude/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
